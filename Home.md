@@ -16,9 +16,12 @@ Permite Integrar sus proyectos con la API de tufactura.co. Emita Facturas y Nota
 <br>`using TuFactura.co;`
 <br>`using TuFactura.co.Modelo;`
 ***
+* Estas constantes pueden ser leídas desde el **webconfig** o de **BD**. Estos Parámetros son entregados con la suscripción. Visite www.tufactura.co
 <br>`private const string Usuario = "";`
 <br>`private const string Pass = "";`
 <br>`private const string Suscriptor = "";`
-<br> Instancie la clase TuFacturaco. 
-<br>TuFacturaco tufactura = new TuFacturaco(Usuario, Pass, Suscriptor, Ambientes.Habilitacion) ;
+***
+* Instancie la clase TuFacturaco. 
+<br>`TuFacturaco tufactura = new TuFacturaco(Usuario, Pass, Suscriptor, Ambientes.Habilitacion);`
+<br>`Ambientes.Habilitacion` es el ambiente de pruebas.
 
