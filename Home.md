@@ -24,4 +24,9 @@ Permite Integrar sus proyectos con la API de tufactura.co. Emita Facturas y Nota
 * Instancie la clase TuFacturaco. 
 <br>`TuFacturaco tufactura = new TuFacturaco(Usuario, Pass, Suscriptor, Ambientes.Habilitacion);`
 <br>`Ambientes.Habilitacion` es el ambiente de pruebas.
+***
+### Métodos Disponibles:
+* [EstadoAsync](https://github.com/tufactura-co/NugetTufactura.co/wiki/Estado-Servicio)
+
+
 
