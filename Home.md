@@ -27,6 +27,12 @@ Permite Integrar sus proyectos con la API de tufactura.co. Emita Facturas y Nota
 ***
 ### Métodos Disponibles:
 * [EstadoAsync](https://github.com/tufactura-co/NugetTufactura.co/wiki/Estado-Servicio)
+* [CrearActualizarPersonaAsync](https://github.com/tufactura-co/NugetTufactura.co/wiki/CrearActualizarPersonaAsync)
+* [EmitirFacturaAsync](https://github.com/tufactura-co/NugetTufactura.co/wiki/EmitirFacturaAsync)
+* [ConsultarTrazabilidadFacturaAsync](https://github.com/tufactura-co/NugetTufactura.co/wiki/ConsultarTrazabilidadFacturaAsync)
+* [EmitirNotasAsync](https://github.com/tufactura-co/NugetTufactura.co/wiki/EmitirNotasAsync)
+* [ConsultarTrazabilidadNotaAsync](https://github.com/tufactura-co/NugetTufactura.co/wiki/ConsultarTrazabilidadNotaAsync)
+* [CargarAnexosAsync](https://github.com/tufactura-co/NugetTufactura.co/wiki/CargarAnexosAsync)
 
 
 
