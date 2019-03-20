@@ -37,6 +37,7 @@ _Debe Adquirir una Suscripción en www.tufactura.co. Hay Suscripciones Gratis._
 * [Código Completo](https://github.com/tufactura-co/NugetTufactura.co/blob/master/prueba-Nuget/Program.cs)
 * [Ayuda API TuFactura.co](http://integradordemo.tufactura.co/Help)
 * [Adquirir Suscripción](www.tufactura.co)
+* [Información Nuget](https://www.nuget.org/packages/TuFactura.co/)
 
 
 
