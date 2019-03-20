@@ -3,6 +3,7 @@ Permite crear o actualizar el adquirente o tercero de la factura  de venta. Para
 ***
 * Para Crear o Actualizar el adquirente: 
 <br>`TuFacturaco tufactura = new TuFacturaco(Usuario, Pass, Suscriptor, Ambientes.Habilitacion);`
+<br>`Persona Tercero = new Persona();`
 <br>`var persona =  tufactura.CrearActualizarPersonaAsync(Tercero).Result.Persona.FirstOrDefault();`
 
 Para obtener información detallada de los campos del objeto  [**_Persona_**](http://integradordemo.tufactura.co/Help/ResourceModel?modelName=Persona) [ir Ayuda API](http://integradordemo.tufactura.co/Help/ResourceModel?modelName=Persona)
