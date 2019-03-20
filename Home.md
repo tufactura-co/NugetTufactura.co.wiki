@@ -1,5 +1,5 @@
 # TuFactura.co
-Permite Integrar sus proyectos con la API de tufactura.co. Emita Facturas y Notas Electrónica para Colombia cumpliendo con todas las normas vigentes.
+Permite Integrar sus proyectos con la API de tufactura.co. Emita Facturas y Notas Electrónica para Colombia cumpliendo con todas las normas vigentes. [Wiki Tufactura](https://github.com/tufactura-co/NugetTufactura.co/wiki)
 
 _Debe Adquirir una Suscripción en www.tufactura.co. Hay Suscripciones Gratis._
 ***
@@ -38,6 +38,7 @@ _Debe Adquirir una Suscripción en www.tufactura.co. Hay Suscripciones Gratis._
 * [Ayuda API TuFactura.co](http://integradordemo.tufactura.co/Help)
 * [Adquirir Suscripción](www.tufactura.co)
 * [Información Nuget](https://www.nuget.org/packages/TuFactura.co/)
+* [Wiki](https://github.com/tufactura-co/NugetTufactura.co/wiki)
 
 
 
