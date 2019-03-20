@@ -30,8 +30,10 @@ _Debe Adquirir una Suscripción en www.tufactura.co. Hay Suscripciones Gratis._
 * [ConsultarTrazabilidadNotaAsync](https://github.com/tufactura-co/NugetTufactura.co/wiki/ConsultarTrazabilidadNotaAsync)
 * [CargarAnexosAsync](https://github.com/tufactura-co/NugetTufactura.co/wiki/CargarAnexosAsync)
 * [Utilidades](https://github.com/tufactura-co/NugetTufactura.co/wiki/Utilidades)
-### Persistencia
+### Persistencia:
 * [Modelo](https://github.com/tufactura-co/NugetTufactura.co/wiki/Modelo)
+### Recursos:
+* [Solución Visual](https://codeload.github.com/tufactura-co/NugetTufactura.co/zip/master)
 
 
 
