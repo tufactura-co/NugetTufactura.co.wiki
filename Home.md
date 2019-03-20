@@ -34,6 +34,9 @@ _Debe Adquirir una Suscripción en www.tufactura.co. Hay Suscripciones Gratis._
 * [Modelo](https://github.com/tufactura-co/NugetTufactura.co/wiki/Modelo)
 ### Recursos:
 * [Solución Visual](https://codeload.github.com/tufactura-co/NugetTufactura.co/zip/master)
+* [Código Completo](https://github.com/tufactura-co/NugetTufactura.co/blob/master/prueba-Nuget/Program.cs)
+* [Ayuda API TuFactura.co](http://integradordemo.tufactura.co/Help)
+* [Adquirir Suscripción](www.tufactura.co)
 
 
 
