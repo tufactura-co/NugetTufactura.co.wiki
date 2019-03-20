@@ -7,8 +7,8 @@ Permite crear o actualizar el adquirente o tercero de la factura  de venta. Para
 
 Para obtener información detallada de los campos del objeto  [**_Persona_**](http://integradordemo.tufactura.co/Help/ResourceModel?modelName=Persona) [ir Ayuda API](http://integradordemo.tufactura.co/Help/ResourceModel?modelName=Persona)
 ***
-El método retorna un Objeto [**_Persona_**](http://integradordemo.tufactura.co/Help/ResourceModel?modelName=Persona) con la información almacenada en https://Tufactura.co 
-***
+El método retorna un Objeto [**_Persona_**](http://integradordemo.tufactura.co/Help/ResourceModel?modelName=Persona) con la información almacenada en https://Tufactura.co. 
+
 La librería valida que los objetos utilizados cumplan con los requisitos mínimos ([Ver Validaciones](http://integradordemo.tufactura.co/Help/ResourceModel?modelName=Persona)) antes de enviar las informacíon al servicio. Si el Objeto tiene uno o varios errores, en el mensaje de la excepción se detallará cada uno   
 
 > La clase se encuentra disponible en el apartado **[Modelo](https://github.com/tufactura-co/NugetTufactura.co/wiki/Modelo)**
