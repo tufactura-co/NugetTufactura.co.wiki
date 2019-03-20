@@ -22,7 +22,7 @@ _Debe Adquirir una Suscripción en www.tufactura.co. Hay Suscripciones Gratis._
 <br>`Ambientes.Habilitacion` es el ambiente de pruebas.
 ***
 ### Métodos Disponibles:
-* [EstadoAsync](https://github.com/tufactura-co/NugetTufactura.co/wiki/Estado-Servicio)
+* [EstadoAsync](https://github.com/tufactura-co/NugetTufactura.co/wiki/EstadoAsync)
 * [CrearActualizarPersonaAsync](https://github.com/tufactura-co/NugetTufactura.co/wiki/CrearActualizarPersonaAsync)
 * [EmitirFacturaAsync](https://github.com/tufactura-co/NugetTufactura.co/wiki/EmitirFacturaAsync)
 * [ConsultarTrazabilidadFacturaAsync](https://github.com/tufactura-co/NugetTufactura.co/wiki/ConsultarTrazabilidadFacturaAsync)
