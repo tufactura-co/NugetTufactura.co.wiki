@@ -41,7 +41,7 @@ El método retorna un Objeto **_FacturaEmitida_** con las siguientes Propiedades
 <br>`DateTime? DocumentoCreado`
 <br>`string FacturaPrefijo`
 ***
-La librería valida que los objetos utilizados cumplan con los requisitos mínimos ([Ver Validaciones](http://integradordemo.tufactura.co/Help/ResourceModel?modelName=Persona)) antes de enviar las informacíon al servicio. Si el Objeto tiene uno o varios errores, en el mensaje de la excepción se detallará cada uno   
+La librería valida que los objetos utilizados cumplan con los requisitos mínimos ([Ver Validaciones](http://integradordemo.tufactura.co/Help/ResourceModel?modelName=FacturaVenta)) antes de enviar las informacíon al servicio. Si el Objeto tiene uno o varios errores, en el mensaje de la excepción se detallará cada uno   
 
 > La clase se encuentra disponible en el apartado **[Modelo](https://github.com/tufactura-co/NugetTufactura.co/wiki/Modelo)**
 <br> [Home](https://github.com/tufactura-co/NugetTufactura.co/wiki)
