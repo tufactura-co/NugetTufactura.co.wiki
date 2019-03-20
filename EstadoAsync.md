@@ -36,6 +36,6 @@ Permite consultar el estado de los microservicios: Integración y Facturación. 
 <br>`string ReslucionFechaHasta`
 <br>`string ResolucionTipo`
 ***
-* La clase se encuentra disponible en el apartado **[Modelo](https://github.com/tufactura-co/NugetTufactura.co/wiki/Modelo)**
-
-[Home](https://github.com/tufactura-co/NugetTufactura.co/wiki)
+> La clase se encuentra disponible en el apartado **[Modelo](https://github.com/tufactura-co/NugetTufactura.co/wiki/Modelo)**
+<br> [Home](https://github.com/tufactura-co/NugetTufactura.co/wiki)
+***
