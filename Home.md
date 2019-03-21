@@ -31,7 +31,7 @@
 * [CargarAnexosAsync](https://github.com/tufactura-co/NugetTufactura.co/wiki/CargarAnexosAsync)
 * [Utilidades](https://github.com/tufactura-co/NugetTufactura.co/wiki/Utilidades)
 ### Persistencia:
-* [Modelo](https://github.com/tufactura-co/NugetTufactura.co/tree/6e1f2b3d7171b7e978de9c975be3ce9a9482269c/Modelo)
+* [Modelo](https://github.com/tufactura-co/NugetTufactura.co/wiki/Modelo)
 ### Recursos:
 * [Solución Visual](https://codeload.github.com/tufactura-co/NugetTufactura.co/zip/master)
 * [Código Completo](https://github.com/tufactura-co/NugetTufactura.co/blob/master/prueba-Nuget/Program.cs)
