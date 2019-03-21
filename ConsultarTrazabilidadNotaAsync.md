@@ -1,4 +1,3 @@
-> ### ConsultarTrazabilidadNotaAsync
 Permite Consultar el último estado y todo el histórico de trazabilidad de la Nota Débito/Crédito. Se requiere el NotaId retornado por el Método `EmitirNotasAsync`.
 ***
 * Para Consultar la Trazabilidad de una Nota Débito/Crédito: 
