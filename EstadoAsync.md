@@ -1,4 +1,3 @@
-> ### EstadoAsync:
 Permite consultar el estado de los microservicios: Integración y Facturación. Adicionalmente retorna la información del Suscriptor(Obligado a Facturar) e información de las resoluciones de facturación asignadas al suscriptor.
 ***
 * Para Conocer El estado
