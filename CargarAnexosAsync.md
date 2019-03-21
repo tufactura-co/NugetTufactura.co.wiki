@@ -9,33 +9,22 @@ El método `CargarAnexosAsync` Recibe una `List<AdjuntoInput>` la cual puede ser
 > Los Adjuntos en nuestra plataforma están clasificados en tres tipos:
 > 1. **TipoAdjunto.Representacion**: Este tipo de adjunto es usado para cargar la representación gráfica (PDF) de la Factura o nota Débito/Crédito. Este adjunto es enviado en el correo electrónico o mensaje de WhatsApp de notificación de la Factura o Nota Débito/Crédito. Solo se puede cargar este tipo de adjunto si el documento Electrónico no ha sido notificado al Adquirente. Se tomará el archivo más reciente en caso de haber cargado varios adjuntos de este tipo.
 > 2. **TipoAdjunto.AdjuntoCorreo**: Son adjuntos que se incluirán en el correo de notificación de la Factura o nota Débito/Crédito. Se recomienda subirlos junto con los adjuntos **TipoAdjunto.Representacion** en la misma carga de Anexos. Es posible que si se carga primero los adjuntos **TipoAdjunto.Representacion** y luego los **TipoAdjunto.AdjuntoCorreo** el **`Micro Servicio Notificar`** realice la notificación del documento cuando  identifique que existe las representación Gráfica del documento, impidiendo la carga de este tipo de Adjunto. 
-> 3. TipoAdjunto.AdjuntoPortal: Los adjuntos de este tipo son aquellos que solo van ha estar disponibles para ser descargados en el [Portal Web](http://portal.tufactura.co/) del obligado o del adquiriente. este tipo de adjuntos pueden ser cargados antes de que el documento electrónico sea: Auto aprobado, aprobado o rechazado.
+> 3. **TipoAdjunto.AdjuntoPortal**: Los adjuntos de este tipo son aquellos que solo van ha estar disponibles para ser descargados en el [Portal Web](http://portal.tufactura.co/) del obligado o del adquiriente. este tipo de adjuntos pueden ser cargados antes de que el documento electrónico sea: Auto aprobado, aprobado o rechazado.
 
 > Todos los adjuntos quedan disponibles para su descarga en el [Portal Web](http://portal.tufactura.co/).
+> los Adjuntos tipo **TipoAdjunto.AdjuntoCorreo** y **TipoAdjunto.AdjuntoPortal** Generan Costos Adicionales
 
 
-El método retorna un Objeto **_FacturaTraza_** con las siguientes Propiedades: 
-* **FacturaTraza:**
-<br>`string FactId`
-<br>`DateTime? FacturaFechaRecibida`
-<br>`DateTime? FacturaFecha`
-<br>`string FacturaNumero`
-<br>`long TrazaCodigo`
-<br>`string TrazaNombre`
-<br>`string TrazaDescripcion`
-<br>`long FacturaResolucion`
-<br>`DateTime? FacturaFechaRechazoAceptacion`
-<br>`string FacturaMotivoRechazo`
-<br>`long Tercero`
-<br>`DateTime? FacturaFechaCambio`
-<br>`string FacturaReferencia10`
-<br>`List<FacturaTrazabilidad> FacturaTrazabilidad`
-* **FacturaTrazabilidad** Retorna una lista con las siguientes propiedades:
-<br>`DateTime? FechaTrazabilidad`
-<br>`long CodigoTrazabilidad`
-<br>`string NombreTrazabilidad`
-<br>`string DescripcionTrazabilidad`
-<br>`string NonceClienteTrazabilidad`
+El método retorna un Objeto **AnexoCargado** con las siguientes Propiedades: 
+* **AnexoCargado:**
+<br>` string DocId`
+<br>` bool Estdo`
+<br>` string EstadoDocumento`
+<br>` int AdjuntosNotificadosCargados` **`TipoAdjunto.AdjuntoCorreo`**
+<br>` int AdjuntosCargados`  **`TipoAdjunto.AdjuntoPortal`** 
+<br>` int AdjuntosNotificadosTotales`
+<br>` int AdjuntosTotales`
+<br>` string Observacion`
 
   
 
