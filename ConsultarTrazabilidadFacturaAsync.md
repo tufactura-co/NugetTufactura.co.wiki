@@ -1,4 +1,3 @@
-> ### ConsultarTrazabilidadFacturaAsync
 Permite Consultar el último estado y todo el histórico de trazabilidad de la factura. Se requiere el FactId retornado por el Método `EmitirFacturaAsync`.
 ***
 * Para Consultar la Trazabilidad de una Factura: 
