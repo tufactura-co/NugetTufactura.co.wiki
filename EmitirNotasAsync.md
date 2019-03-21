@@ -1,4 +1,3 @@
-> ### EmitirNotasAsync
 Permite Emitir una Nota Débito/Crédito De Venta según modelo 2242. Las notas electrónicas deben ser generadas solo para las Facturas Procesadas por www.Tufactura.co. 
 ***
 * Para Emitir Una Nota Débito/Crédito Electrónica: 
