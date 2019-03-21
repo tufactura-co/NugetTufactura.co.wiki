@@ -1,4 +1,3 @@
-> ### EmitirFacturaAsync
 Permite Emitir una factura de Venta según modelo 2242. Para poder emitir una factura de venta se debe crear primero el adquirente. 
 ***
 * Para Emitir Una Factura Electrónica: 
