@@ -13,6 +13,7 @@ El método `CargarAnexosAsync` Recibe una `List<AdjuntoInput>` la cual puede ser
 
 > Todos los adjuntos quedan disponibles para su descarga en el [Portal Web](http://portal.tufactura.co/).
 
+
 El método retorna un Objeto **_FacturaTraza_** con las siguientes Propiedades: 
 * **FacturaTraza:**
 <br>`string FactId`
