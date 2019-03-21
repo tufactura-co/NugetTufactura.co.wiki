@@ -1,4 +1,3 @@
-> ### CrearActualizarPersonaAsync
 Permite crear o actualizar el adquirente o tercero de la factura  de venta. Para poder emitir una factura de venta se debe crear primero el adquirente. Cuando el adquirente ya existe el método actualiza la información no sensible del adquirente.
 ***
 * Para Crear o Actualizar el adquirente: 
