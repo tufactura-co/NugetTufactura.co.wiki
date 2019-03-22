@@ -37,8 +37,8 @@
 
 <br>`static private FacturaVenta ObtenerFacturaVenta()`
 <br>`        {`
-<br>            `FacturaVenta Factura = new FacturaVenta();`
-<br>            `Cabecera CabeceraFactura = new Cabecera();`
+<br>`            FacturaVenta Factura = new FacturaVenta();`
+<br>`            Cabecera CabeceraFactura = new Cabecera();`
 
            CabeceraFactura.DocumentoReferencia10 = Guid.NewGuid().ToString(); 
             CabeceraFactura.Subtotal = 457500;
@@ -128,5 +128,111 @@
 * [Ver FacturaVenta.cs](https://github.com/tufactura-co/NugetTufactura.co/blob/master/Modelo/FacturaVenta.cs)
 * [Ver Clase](http://integradordemo.tufactura.co/Help/ResourceModel?modelName=FacturaVenta)
 ***
+* **Clase NotaVenta**
+<br>`NotaVenta NotaCredito = new NotaVenta();`
+<br>`//Simulamos los datos de la Nota`
+<br>`NotaCredito = ObtenerNotaVenta(facturaEmitida);`
+* **ObtenerNotaVenta(facturaEmitida);**
+
+<br>`static private NotaVenta ObtenerNotaVenta(FacturaEmitida facturaaplicar)`
+<br>`  {`
+<br>`            NotaVenta Nota = new NotaVenta();` 
+<br>`            CabeceraNota CabeceraNota = new CabeceraNota();` 
+
+            CabeceraNota.DocumentoReferencia1 = Guid.NewGuid().ToString();
+            CabeceraNota.DocumentoReferencia2 = null;
+            CabeceraNota.DocumentoReferencia3 = null;
+            CabeceraNota.DocumentoReferencia4 = null;
+            CabeceraNota.NotaTipo = "C";
+            CabeceraNota.Subtotal = 520;
+            CabeceraNota.Base = 468;
+            CabeceraNota.Descuentos = 52;
+            CabeceraNota.Abonos = 0;
+            CabeceraNota.Cargos = 1710077;
+            CabeceraNota.ImpuestosRetenidos = 11.7M;
+            CabeceraNota.Total = 545.22M;
+            CabeceraNota.NumeroResolucionNota = null;
+            CabeceraNota.ConsecutivoFactura = facturaaplicar.FacturaGenerada.FacturaNumero;
+            CabeceraNota.CodigoMonedaNota = "USD";
+            CabeceraNota.CodigoEstablecimiento = "E-02";
+            CabeceraNota.TiempoEsperaEmision = 0;
+            CabeceraNota.CodigoNotificacionAdicional = "";
+            CabeceraNota.CodigoConceptoNota = "2";
+            CabeceraNota.TotalCop = 1710077;         
+            
+
+            Observaciones Observacion = new Observaciones();
+            Observacion.Lista.Add("Observacion 1");
+            Observacion.Lista.Add("Observacion 2");
+            Observacion.Lista.Add("Observacion 3");
+
+            List<ItemNota> DetalleNota = new List<ItemNota>();
+
+            DetalleNota.Add(new ItemNota
+            {
+                IdItems = "1",
+                Cantidad = 10,
+                Descripcion = "Pqtes de Lana Roja",
+                EanUpc = "931804231236",
+                Presentacion = "Docena",
+                Referencia = "RTF15B20",
+                ValorUnitario = 100,
+                SubTotal = 1000,
+                ValorTotal = 1000
+            });
+            DetalleNota.Add(new ItemNota
+            {
+                IdItems = "2",
+                Cantidad = 1,
+                Descripcion = "Smart Phone samsung",
+                EanUpc = "931804231236",
+                Presentacion = "Unidad",
+                Referencia = "Galaxy S10+",
+                ValorUnitario = 450000,
+                Serial = "39000000014521",
+                SubTotal = 450000,
+                ValorTotal = 450000
+            });
+            DetalleNota.Add(new ItemNota
+            {
+                IdItems = "3",
+                Cantidad = 1,
+                Descripcion = "Cubeta x 30 huevos",
+                Presentacion = "Panal",
+                Referencia = "HAA30",
+                ValorUnitario = 6500,
+                SubTotal = 6500,
+                ValorTotal = 6500
+            });
+
+            List<ItmsImpuesto> Impuestos = new List<ItmsImpuesto>();
+
+            Impuestos.Add(new ItmsImpuesto
+            {
+                IdItems = "1",
+                CodigoImpuesto = "01",
+                BaseImpuesto = 450000,
+                TarifaImpuesto = "19",
+                ValorImpuesto = 85500
+            });
+            Impuestos.Add(new ItmsImpuesto
+            {
+                IdItems = "2",
+                CodigoImpuesto = "01",
+                BaseImpuesto = 1000,
+                TarifaImpuesto = "8",
+                ValorImpuesto = 80
+            });
+
+            Nota.Cabecera = CabeceraNota;
+            Nota.Observaciones = Observacion;
+            Nota.Items = DetalleNota;
+            Nota.ItmsImpuestos = Impuestos;
+            return Nota;
+
+       }
+
+            
+            
 
 ### [**Ver todos los .cs**](https://github.com/tufactura-co/NugetTufactura.co/tree/6e1f2b3d7171b7e978de9c975be3ce9a9482269c/Modelo)
