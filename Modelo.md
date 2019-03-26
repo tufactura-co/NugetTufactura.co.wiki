@@ -261,8 +261,8 @@
 <br>`       return Adjuntos;`
 <br>`      }`
 
-* [Ver NotaVenta.cs](https://github.com/tufactura-co/NugetTufactura.co/blob/master/Modelo/NotaVenta.cs)
-* [Ver AdjuntoInput](http://integradordemo.tufactura.co/Help/ResourceModel?modelName=AdjuntoInput)
+* [Ver Adjunto.cs](https://github.com/tufactura-co/NugetTufactura.co/blob/master/Modelo/Adjunto.cs)
+* [Ver Adjunto](http://integradordemo.tufactura.co/Help/ResourceModel?modelName=AdjuntoInput)
 ***         
 
 ### [**Ver todos los .cs**](https://github.com/tufactura-co/NugetTufactura.co/tree/6e1f2b3d7171b7e978de9c975be3ce9a9482269c/Modelo)
