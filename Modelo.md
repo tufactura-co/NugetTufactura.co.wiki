@@ -234,7 +234,35 @@
 
 * [Ver NotaVenta.cs](https://github.com/tufactura-co/NugetTufactura.co/blob/master/Modelo/NotaVenta.cs)
 * [Ver Clase](http://integradordemo.tufactura.co/Help/ResourceModel?modelName=NotaVenta)
-***            
-            
+***
+* **`List<AdjuntoInput>`**
+<br>`List<AdjuntoInput> Adjuntos = new List<AdjuntoInput>();`
+<br>`//simulamos los adjuntos a cargar como anexos`
+<br>`Adjuntos =ObtenerAdjuntos(tufactura);`
+* **ObtenerAdjuntos(tufactura);**
+<br>`static private List<AdjuntoInput> ObtenerAdjuntos(TuFacturaco tufactura)`
+<br>`{`
+
+<br>   _//El método tiene sobrecargas para recibir un Stream o MemoryStream_
+<br>  _/*tufactura.GenerarAdjunto(Stream stream, TipoAdjunto tipo, string NombreArchivo)_
+<br>  _tufactura.GenerarAdjunto(MemoryStream memoryStream, TipoAdjunto tipo, string NombreArchivo)*/_
+
+<br>`  List<AdjuntoInput> Adjuntos = new List<AdjuntoInput>();`
+<br>`       var archivo = tufactura.GenerarAdjunto(@"C:\Temp\02_nov._2018_10_57_4.pdf", TipoAdjunto.Representacion);`
+<br>`       Adjuntos.Add(archivo);`
+<br>`       archivo = tufactura.GenerarAdjunto(@"C:\Temp\face_f081102337100000005CF.zip", TipoAdjunto.AdjuntoCorreo);`
+<br>`       Adjuntos.Add(archivo);`
+<br>`       archivo = tufactura.GenerarAdjunto(@"C:\Temp\Reporte-811023371.xlsx", TipoAdjunto.AdjuntoCorreo);`
+<br>`       Adjuntos.Add(archivo);`
+<br>`       archivo = tufactura.GenerarAdjunto(@"C:\Temp\Braveheart Remix [Tiesto].mp3", TipoAdjunto.AdjuntoPortal);`
+<br>`       Adjuntos.Add(archivo);`
+<br>`       archivo = tufactura.GenerarAdjunto(@"C:\Temp\ImpresionFinal.mp4", TipoAdjunto.AdjuntoPortal);`
+<br>`       Adjuntos.Add(archivo);`
+<br>`       return Adjuntos;`
+<br>`      }`
+
+* [Ver NotaVenta.cs](https://github.com/tufactura-co/NugetTufactura.co/blob/master/Modelo/NotaVenta.cs)
+* [Ver AdjuntoInput](http://integradordemo.tufactura.co/Help/ResourceModel?modelName=AdjuntoInput)
+***         
 
 ### [**Ver todos los .cs**](https://github.com/tufactura-co/NugetTufactura.co/tree/6e1f2b3d7171b7e978de9c975be3ce9a9482269c/Modelo)
