@@ -4,7 +4,7 @@ Permite Cargar todo tipo de Anexos(PDF, ZIP, XLSX, MP3, MP4 etc) a las Facturas 
 <br>`TuFacturaco tufactura = new TuFacturaco(Usuario, Pass, Suscriptor, Ambientes.Habilitacion);`
 <br>`var AnexosFactura = tufactura.CargarAnexosAsync(facturaEmitida.FacturaGenerada.FactId, Adjuntos).Result;`
 ***
-El método `CargarAnexosAsync` Recibe una `List<AdjuntoInput>` la cual puede ser generada con el método utilitario  **GenerarAdjunto** en el apartado  [Utilidades](https://github.com/tufactura-co/NugetTufactura.co/wiki/Utilidades).
+El método `CargarAnexosAsync` Recibe una `List<AdjuntoInput>` la cual puede ser generada con el método   **GenerarAdjunto** en el apartado  [Modelo](https://github.com/tufactura-co/NugetTufactura.co/wiki/Modelo).
 
 > Los Adjuntos en nuestra plataforma están clasificados en tres tipos:
 > 1. **TipoAdjunto.Representacion**: Este tipo de adjunto es usado para cargar la representación gráfica (PDF) de la Factura o nota Débito/Crédito. Este adjunto es enviado en el correo electrónico o mensaje de WhatsApp de notificación de la Factura o Nota Débito/Crédito. Solo se puede cargar este tipo de adjunto si el documento Electrónico no ha sido notificado al Adquirente. Se tomará el archivo más reciente en caso de haber cargado varios adjuntos de este tipo.
