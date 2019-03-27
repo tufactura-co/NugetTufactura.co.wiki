@@ -9,7 +9,7 @@ Permite Emitir una factura de Venta según modelo 2242. Para poder emitir una fa
 2. **Generación:** Se Consulta la información del documento electrónico, se generar el XML y se firma el documento por parte del _micro servicio_  **Facturar**. Cuando El Documento es generado, el Objeto `FacturaGenerada` en su propiedad `Estado` es igual a **true**. En este momento el documento electrónico (Factura, Nota Débito/Crédito) contiene todas las propiedades y requisitos que trata el decreto 2242. La fecha y hora de este momento es la fecha del documento electrónico. Siendo esta fecha la fecha que tiene los efectos tributarios y de título Valor para las facturas.
 
 Para obtener información detallada de los campos del objeto  [**_FacturaVenta_**](http://integradordemo.tufactura.co/Help/ResourceModel?modelName=FacturaVenta) [ir Ayuda API](http://integradordemo.tufactura.co/Help/ResourceModel?modelName=FacturaVenta)
-> <br>Par ver un ejemplo del uso del objeto **FacturaVenta** ver el apartado [Utilidades](https://github.com/tufactura-co/NugetTufactura.co/wiki/Utilidades)
+> <br>Par ver un ejemplo del uso del objeto **FacturaVenta** ver el apartado [Modelo](https://github.com/tufactura-co/NugetTufactura.co/wiki/Modelo)
 
 El método retorna un Objeto **_FacturaEmitida_** con las siguientes Propiedades:
 <br>`FacturaRecibida` 
